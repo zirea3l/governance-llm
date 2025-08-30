@@ -1,0 +1,5 @@
+[
+    { "name": "Ambient Air Quality (PM2.5, PM10, NO2)", "type": "air", "source": "CPCB Open APIs", "status": "active" },
+    { "name": "Surface Water Quality (WQI)", "type": "water", "source": "State Pollution Control Board", "status": "active" },
+    { "name": "Solid Waste Collection (Ward-level)", "type": "waste", "source": "Urban Local Body", "status": "beta"}
+]
